@@ -9,11 +9,17 @@
 
 This project uses unsupervised machine learning to group mall customers by annual income and spending behaviour. The segments help a business find high-value customers and plan targeted marketing.
 
+## Key Results
+
+| Customers | Segments | Silhouette Score | Most valuable group |
+|:---:|:---:|:---:|:---:|
+| 200 | 5 | 0.55 | 39 high-income, high-spending customers |
+
 ## Dashboard
 
 A one-page summary of the customer base and the five segments, built with Matplotlib and Seaborn.
 
-![Customer Segmentation Dashboard](outputs/dashboard.png)
+![Customer Segmentation Dashboard](dashboard.png)
 
 ## Objectives
 
@@ -49,31 +55,31 @@ Load and inspect → check missing values and duplicates → EDA → select feat
 
 There are 112 female (56%) and 88 male (44%) customers.
 
-![Gender Distribution](outputs/gender_distribution.png)
+![Gender Distribution](gender_distribution.png)
 
 ### Age Distribution
 
 Ages range from 18 to 70, with an average of 38.9 and a median of 36.
 
-![Age Distribution](outputs/age_distribution.png)
+![Age Distribution](age_distribution.png)
 
 ### Annual Income Distribution
 
 Income ranges from 15k to 137k dollars. Half of the customers earn between 41.5k and 78k.
 
-![Annual Income Distribution](outputs/annual_income_distribution.png)
+![Annual Income Distribution](annual_income_distribution.png)
 
 ### Spending Score Distribution
 
 Scores range from 1 to 99 and average 50.2, with many customers near the middle.
 
-![Spending Score Distribution](outputs/spending_score_distribution.png)
+![Spending Score Distribution](spending_score_distribution.png)
 
 ### Correlation Heatmap
 
 Age has a mild negative correlation with spending score (-0.33). Income and spending score show almost no linear correlation (0.01), yet the scatter plot shows clear groups. CustomerID is only an identifier, so ignore its correlations.
 
-![Correlation Heatmap](outputs/correlation_heatmap.png)
+![Correlation Heatmap](correlation_heatmap.png)
 
 ## K-Means Clustering
 
@@ -83,13 +89,13 @@ Features used: **Annual Income (k$)** and **Spending Score (1-100)**, both scale
 
 The fall in WCSS slows after k = 5. The Silhouette Score is also highest at k = 5 among k = 2 to 10, so five clusters are used.
 
-![Elbow Method](outputs/elbow_method.png)
+![Elbow Method](elbow_method.png)
 
 ### Customer Segments
 
 Five groups are visible. The red X marks show the cluster centres.
 
-![Customer Segments](outputs/customer_segments.png)
+![Customer Segments](customer_segments.png)
 
 ## Cluster Analysis
 
@@ -112,17 +118,6 @@ Five groups are visible. The red X marks show the cluster centres.
 - Cluster 2 is the youngest group and spends heavily despite lower income.
 - Cluster 0 is the largest group (40%) and suits broad promotions.
 
-## Repository Structure
-
-```text
-customer-segmentation-kmeans/
-├── Mall_Customers.csv
-├── customer_segmentation.ipynb
-├── Customer_Segmentation_Results.csv
-├── outputs/
-└── README.md
-```
-
 ## How to Run
 
 ```bash
@@ -144,6 +139,6 @@ K-Means found five understandable customer segments that can support targeting a
 
 GitHub: [sagaryadav9869-hash](https://github.com/sagaryadav9869-hash)
 
-LinkedIn: [Connect with me](YOUR-LINKEDIN-URL)
+LinkedIn: [Sagar Yadav](https://www.linkedin.com/in/sagar-yadav-b66608361/)
 
 ⭐ If you find this project useful, consider giving the repository a star!
