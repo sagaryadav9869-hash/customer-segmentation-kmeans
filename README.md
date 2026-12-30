@@ -55,31 +55,29 @@ Load and inspect → check missing values and duplicates → EDA → select feat
 
 There are 112 female (56%) and 88 male (44%) customers.
 
-![Gender Distribution]
 
 ### Age Distribution
 
 Ages range from 18 to 70, with an average of 38.9 and a median of 36.
 
-![Age Distribution]
+
 
 ### Annual Income Distribution
 
 Income ranges from 15k to 137k dollars. Half of the customers earn between 41.5k and 78k.
 
-![Annual Income Distribution]
+
 
 ### Spending Score Distribution
 
 Scores range from 1 to 99 and average 50.2, with many customers near the middle.
 
-![Spending Score Distribution]
+
 
 ### Correlation Heatmap
 
 Age has a mild negative correlation with spending score (-0.33). Income and spending score show almost no linear correlation (0.01), yet the scatter plot shows clear groups. CustomerID is only an identifier, so ignore its correlations.
 
-![Correlation Heatmap]
 
 ## K-Means Clustering
 
@@ -89,13 +87,11 @@ Features used: **Annual Income (k$)** and **Spending Score (1-100)**, both scale
 
 The fall in WCSS slows after k = 5. The Silhouette Score is also highest at k = 5 among k = 2 to 10, so five clusters are used.
 
-![Elbow Method]
+
 
 ### Customer Segments
 
 Five groups are visible. The red X marks show the cluster centres.
-
-![Customer Segments]
 
 ## Cluster Analysis
 
